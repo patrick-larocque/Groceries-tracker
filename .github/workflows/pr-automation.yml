@@ -1,26 +1,26 @@
 name: PR Automation
 
 on:
-  pull_request_target:
-    types: [opened, reopened, synchronize, ready_for_review]
+    pull_request_target:
+        types: [opened, reopened, synchronize, ready_for_review]
 
 permissions:
-  contents: read
-  pull-requests: write
+    contents: read
+    pull-requests: write
 
 jobs:
-  label:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Label PR by changed files
-        uses: actions/labeler@v5
-        with:
-          repo-token: "${{ secrets.GITHUB_TOKEN }}"
+    label:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Label PR by changed files
+              uses: actions/labeler@v5
+              with:
+                  repo-token: "${{ secrets.GITHUB_TOKEN }}"
 
-  assign:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Auto assign PR
-        uses: kentaro-m/auto-assign-action@v2.0.0
-        with:
-          repo-token: "${{ secrets.GITHUB_TOKEN }}"
+    assign:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Auto assign PR
+              uses: kentaro-m/auto-assign-action@v2.0.0
+              with:
+                  repo-token: "${{ secrets.GITHUB_TOKEN }}"
