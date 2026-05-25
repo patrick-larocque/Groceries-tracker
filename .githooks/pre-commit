@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [[ -f "pom.xml" ]]; then
+  echo "Running Maven tests before commit..."
+  mvn -B test
+else
+  echo "No pom.xml found. Skipping Maven pre-commit checks."
+fi

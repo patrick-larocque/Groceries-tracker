@@ -1,0 +1,12 @@
+{
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "always"
+  },
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "java.saveActions.organizeImports": true,
+  "[markdown]": {
+    "editor.wordWrap": "on"
+  }
+}

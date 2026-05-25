@@ -1,0 +1,14 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file: "docs/**"
+      - any-glob-to-any-file: "README.md"
+
+ci:
+  - changed-files:
+      - any-glob-to-any-file: ".github/workflows/**"
+
+configuration:
+  - changed-files:
+      - any-glob-to-any-file: ".vscode/**"
+      - any-glob-to-any-file: ".github/*.yml"
+      - any-glob-to-any-file: ".github/*.yaml"

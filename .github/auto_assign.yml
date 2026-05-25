@@ -1,0 +1,11 @@
+addReviewers: true
+addAssignees: true
+
+reviewers:
+  - "patrick-larocque"
+
+assignees:
+  - "patrick-larocque"
+
+numberOfReviewers: 1
+numberOfAssignees: 1
